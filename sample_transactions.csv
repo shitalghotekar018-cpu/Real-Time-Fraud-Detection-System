@@ -1,0 +1,33 @@
+amount,hour,distance_from_home,previous_chargebacks,merchant_category,payment_method,description,is_fraud
+18.50,9,2.1,0,grocery,chip,weekly grocery shopping,0
+42.00,13,5.0,0,restaurant,contactless,lunch at cafe,0
+11.25,17,1.2,0,transit,contactless,commute fare,0
+76.40,12,3.4,0,retail,chip,household supplies,0
+24.10,8,0.8,0,coffee,contactless,morning coffee,0
+135.00,15,8.0,0,electronics,chip,phone accessories,0
+59.99,19,4.2,0,retail,contactless,clothing purchase,0
+32.75,11,2.6,0,restaurant,chip,restaurant meal,0
+8.90,7,1.0,0,transit,contactless,train ticket,0
+210.00,14,12.0,0,travel,chip,hotel reservation,0
+16.30,10,2.3,0,grocery,contactless,market purchase,0
+88.00,18,6.5,0,home,chip,home improvement,0
+27.50,12,3.0,0,restaurant,contactless,lunch order,0
+49.95,16,7.1,0,retail,chip,shoes purchase,0
+12.00,20,2.0,0,coffee,contactless,evening snack,0
+64.20,13,4.8,0,grocery,chip,food shopping,0
+105.00,10,5.2,0,health,chip,pharmacy purchase,0
+39.80,17,1.5,0,transit,contactless,bus fare,0
+22.00,9,3.2,0,restaurant,chip,breakfast cafe,0
+1450.00,2,850,2,electronics,online,urgent wire transfer verify account,1
+980.00,3,1200,1,electronics,online,account locked confirm details,1
+2300.00,1,1500,3,travel,online,claim reward provide password,1
+760.00,4,920,2,gift_cards,online,urgent gift card payment,1
+1850.00,0,2100,1,electronics,online,verify identity unusual purchase,1
+1250.00,2,1100,2,jewelry,online,secure account transfer funds,1
+640.00,3,780,1,gift_cards,online,limited offer send payment,1
+3200.00,1,2500,4,electronics,online,confirm account password now,1
+890.00,4,980,2,travel,online,urgent invoice payment,1
+1700.00,0,1800,3,jewelry,online,claim prize transfer money,1
+1120.00,2,1350,1,electronics,online,account verification required,1
+2400.00,3,2000,2,gift_cards,online,send payment immediately,1
+510.00,1,900,1,travel,online,verify details to avoid suspension,1
